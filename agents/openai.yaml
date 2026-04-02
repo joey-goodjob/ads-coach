@@ -1,0 +1,7 @@
+interface:
+  display_name: "Google Ads Coach"
+  short_description: "Review Search Ads data and suggest next optimization steps."
+  default_prompt: "Use $google-ads-coach to diagnose this Google Search Ads account and tell me the next actions."
+
+policy:
+  allow_implicit_invocation: true

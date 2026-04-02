@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "source": "fixture",
+    "api_version": "v22",
+    "goal_type": "conversions",
+    "customer_id": "2222222222",
+    "fetched_at": "2026-04-01T10:00:00Z",
+    "date_ranges": {
+      "current": {
+        "label": "last_7_days",
+        "start": "2026-03-25",
+        "end": "2026-03-31"
+      },
+      "compare": {
+        "label": "previous_7_days",
+        "start": "2026-03-18",
+        "end": "2026-03-24"
+      }
+    }
+  },
+  "current": {
+    "account": {
+      "impressions": 3800,
+      "clicks": 96,
+      "cost_micros": 180000000,
+      "cost": 180.0,
+      "conversions": 0.0,
+      "conversions_value": 0.0,
+      "ctr": 0.0253,
+      "average_cpc": 1.88,
+      "cvr": 0.0,
+      "cpa": null
+    },
+    "campaigns": [
+      {
+        "campaign_id": "1101",
+        "campaign_name": "Lead Search",
+        "status": "ENABLED",
+        "channel_type": "SEARCH",
+        "impressions": 3800,
+        "clicks": 96,
+        "cost_micros": 180000000,
+        "cost": 180.0,
+        "conversions": 0.0,
+        "conversions_value": 0.0,
+        "ctr": 0.0253,
+        "average_cpc": 1.88,
+        "cvr": 0.0,
+        "cpa": null
+      }
+    ],
+    "ad_groups": [],
+    "keywords": [
+      {
+        "campaign_id": "1101",
+        "campaign_name": "Lead Search",
+        "ad_group_id": "2101",
+        "ad_group_name": "Quote",
+        "criterion_id": "3101",
+        "status": "ENABLED",
+        "keyword_text": "roof repair quote",
+        "match_type": "PHRASE",
+        "impressions": 900,
+        "clicks": 30,
+        "cost_micros": 65000000,
+        "cost": 65.0,
+        "conversions": 0.0,
+        "conversions_value": 0.0,
+        "ctr": 0.0333,
+        "average_cpc": 2.17,
+        "cvr": 0.0,
+        "cpa": null
+      },
+      {
+        "campaign_id": "1101",
+        "campaign_name": "Lead Search",
+        "ad_group_id": "2102",
+        "ad_group_name": "Emergency",
+        "criterion_id": "3102",
+        "status": "ENABLED",
+        "keyword_text": "emergency roof repair",
+        "match_type": "EXACT",
+        "impressions": 700,
+        "clicks": 24,
+        "cost_micros": 52000000,
+        "cost": 52.0,
+        "conversions": 0.0,
+        "conversions_value": 0.0,
+        "ctr": 0.0343,
+        "average_cpc": 2.17,
+        "cvr": 0.0,
+        "cpa": null
+      }
+    ],
+    "search_terms": [
+      {
+        "campaign_id": "1101",
+        "campaign_name": "Lead Search",
+        "ad_group_id": "2101",
+        "ad_group_name": "Quote",
+        "search_term": "roof estimate calculator free",
+        "status": "NONE",
+        "impressions": 800,
+        "clicks": 18,
+        "cost_micros": 38000000,
+        "cost": 38.0,
+        "conversions": 0.0,
+        "conversions_value": 0.0,
+        "ctr": 0.0225,
+        "average_cpc": 2.11,
+        "cvr": 0.0,
+        "cpa": null
+      },
+      {
+        "campaign_id": "1101",
+        "campaign_name": "Lead Search",
+        "ad_group_id": "2102",
+        "ad_group_name": "Emergency",
+        "search_term": "cheap roofing tips",
+        "status": "NONE",
+        "impressions": 600,
+        "clicks": 11,
+        "cost_micros": 22000000,
+        "cost": 22.0,
+        "conversions": 0.0,
+        "conversions_value": 0.0,
+        "ctr": 0.0183,
+        "average_cpc": 2.0,
+        "cvr": 0.0,
+        "cpa": null
+      }
+    ],
+    "top_campaigns": [],
+    "top_keywords": [],
+    "top_search_terms": []
+  },
+  "compare": {
+    "account": {
+      "impressions": 3600,
+      "clicks": 88,
+      "cost_micros": 170000000,
+      "cost": 170.0,
+      "conversions": 4.0,
+      "conversions_value": 640.0,
+      "ctr": 0.0244,
+      "average_cpc": 1.93,
+      "cvr": 0.0455,
+      "cpa": 42.5
+    },
+    "campaigns": [],
+    "ad_groups": [],
+    "keywords": [],
+    "search_terms": [],
+    "top_campaigns": [],
+    "top_keywords": [],
+    "top_search_terms": []
+  }
+}

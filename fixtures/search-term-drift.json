@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "source": "fixture",
+    "api_version": "v22",
+    "goal_type": "conversions",
+    "customer_id": "3333333333",
+    "fetched_at": "2026-04-01T10:00:00Z",
+    "date_ranges": {
+      "current": {
+        "label": "last_7_days",
+        "start": "2026-03-25",
+        "end": "2026-03-31"
+      },
+      "compare": {
+        "label": "previous_7_days",
+        "start": "2026-03-18",
+        "end": "2026-03-24"
+      }
+    }
+  },
+  "current": {
+    "account": {
+      "impressions": 6400,
+      "clicks": 160,
+      "cost_micros": 320000000,
+      "cost": 320.0,
+      "conversions": 4.0,
+      "conversions_value": 760.0,
+      "ctr": 0.025,
+      "average_cpc": 2.0,
+      "cvr": 0.025,
+      "cpa": 80.0
+    },
+    "campaigns": [
+      {
+        "campaign_id": "1201",
+        "campaign_name": "Search SaaS",
+        "status": "ENABLED",
+        "channel_type": "SEARCH",
+        "impressions": 6400,
+        "clicks": 160,
+        "cost_micros": 320000000,
+        "cost": 320.0,
+        "conversions": 4.0,
+        "conversions_value": 760.0,
+        "ctr": 0.025,
+        "average_cpc": 2.0,
+        "cvr": 0.025,
+        "cpa": 80.0
+      }
+    ],
+    "ad_groups": [],
+    "keywords": [
+      {
+        "campaign_id": "1201",
+        "campaign_name": "Search SaaS",
+        "ad_group_id": "2201",
+        "ad_group_name": "CRM",
+        "criterion_id": "3201",
+        "status": "ENABLED",
+        "keyword_text": "crm software",
+        "match_type": "BROAD",
+        "impressions": 2400,
+        "clicks": 65,
+        "cost_micros": 138000000,
+        "cost": 138.0,
+        "conversions": 3.0,
+        "conversions_value": 570.0,
+        "ctr": 0.0271,
+        "average_cpc": 2.12,
+        "cvr": 0.0462,
+        "cpa": 46.0
+      },
+      {
+        "campaign_id": "1201",
+        "campaign_name": "Search SaaS",
+        "ad_group_id": "2201",
+        "ad_group_name": "CRM",
+        "criterion_id": "3202",
+        "status": "ENABLED",
+        "keyword_text": "sales crm platform",
+        "match_type": "PHRASE",
+        "impressions": 2000,
+        "clicks": 48,
+        "cost_micros": 102000000,
+        "cost": 102.0,
+        "conversions": 1.0,
+        "conversions_value": 190.0,
+        "ctr": 0.024,
+        "average_cpc": 2.13,
+        "cvr": 0.0208,
+        "cpa": 102.0
+      }
+    ],
+    "search_terms": [
+      {
+        "campaign_id": "1201",
+        "campaign_name": "Search SaaS",
+        "ad_group_id": "2201",
+        "ad_group_name": "CRM",
+        "search_term": "small business crm software",
+        "status": "ADDED",
+        "impressions": 700,
+        "clicks": 18,
+        "cost_micros": 38000000,
+        "cost": 38.0,
+        "conversions": 1.0,
+        "conversions_value": 190.0,
+        "ctr": 0.0257,
+        "average_cpc": 2.11,
+        "cvr": 0.0556,
+        "cpa": 38.0
+      },
+      {
+        "campaign_id": "1201",
+        "campaign_name": "Search SaaS",
+        "ad_group_id": "2201",
+        "ad_group_name": "CRM",
+        "search_term": "customer support jobs",
+        "status": "NONE",
+        "impressions": 1200,
+        "clicks": 24,
+        "cost_micros": 52000000,
+        "cost": 52.0,
+        "conversions": 0.0,
+        "conversions_value": 0.0,
+        "ctr": 0.02,
+        "average_cpc": 2.17,
+        "cvr": 0.0,
+        "cpa": null
+      },
+      {
+        "campaign_id": "1201",
+        "campaign_name": "Search SaaS",
+        "ad_group_id": "2201",
+        "ad_group_name": "CRM",
+        "search_term": "call center training course",
+        "status": "NONE",
+        "impressions": 900,
+        "clicks": 19,
+        "cost_micros": 43000000,
+        "cost": 43.0,
+        "conversions": 0.0,
+        "conversions_value": 0.0,
+        "ctr": 0.0211,
+        "average_cpc": 2.26,
+        "cvr": 0.0,
+        "cpa": null
+      }
+    ],
+    "top_campaigns": [],
+    "top_keywords": [],
+    "top_search_terms": []
+  },
+  "compare": {
+    "account": {
+      "impressions": 6100,
+      "clicks": 155,
+      "cost_micros": 300000000,
+      "cost": 300.0,
+      "conversions": 5.0,
+      "conversions_value": 950.0,
+      "ctr": 0.0254,
+      "average_cpc": 1.94,
+      "cvr": 0.0323,
+      "cpa": 60.0
+    },
+    "campaigns": [],
+    "ad_groups": [],
+    "keywords": [],
+    "search_terms": [],
+    "top_campaigns": [],
+    "top_keywords": [],
+    "top_search_terms": []
+  }
+}

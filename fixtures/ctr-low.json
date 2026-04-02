@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "source": "fixture",
+    "api_version": "v22",
+    "goal_type": "conversions",
+    "customer_id": "1111111111",
+    "fetched_at": "2026-04-01T10:00:00Z",
+    "date_ranges": {
+      "current": {
+        "label": "last_7_days",
+        "start": "2026-03-25",
+        "end": "2026-03-31"
+      },
+      "compare": {
+        "label": "previous_7_days",
+        "start": "2026-03-18",
+        "end": "2026-03-24"
+      }
+    }
+  },
+  "current": {
+    "account": {
+      "impressions": 12000,
+      "clicks": 180,
+      "cost_micros": 240000000,
+      "cost": 240.0,
+      "conversions": 3.0,
+      "conversions_value": 360.0,
+      "ctr": 0.015,
+      "average_cpc": 1.33,
+      "cvr": 0.0167,
+      "cpa": 80.0
+    },
+    "campaigns": [
+      {
+        "campaign_id": "1001",
+        "campaign_name": "Search - Core",
+        "status": "ENABLED",
+        "channel_type": "SEARCH",
+        "impressions": 12000,
+        "clicks": 180,
+        "cost_micros": 240000000,
+        "cost": 240.0,
+        "conversions": 3.0,
+        "conversions_value": 360.0,
+        "ctr": 0.015,
+        "average_cpc": 1.33,
+        "cvr": 0.0167,
+        "cpa": 80.0
+      }
+    ],
+    "ad_groups": [
+      {
+        "campaign_id": "1001",
+        "campaign_name": "Search - Core",
+        "ad_group_id": "2001",
+        "ad_group_name": "Main",
+        "status": "ENABLED",
+        "impressions": 12000,
+        "clicks": 180,
+        "cost_micros": 240000000,
+        "cost": 240.0,
+        "conversions": 3.0,
+        "conversions_value": 360.0,
+        "ctr": 0.015,
+        "average_cpc": 1.33,
+        "cvr": 0.0167,
+        "cpa": 80.0
+      }
+    ],
+    "keywords": [
+      {
+        "campaign_id": "1001",
+        "campaign_name": "Search - Core",
+        "ad_group_id": "2001",
+        "ad_group_name": "Main",
+        "criterion_id": "3001",
+        "status": "ENABLED",
+        "keyword_text": "ai music generator",
+        "match_type": "BROAD",
+        "impressions": 5200,
+        "clicks": 52,
+        "cost_micros": 78000000,
+        "cost": 78.0,
+        "conversions": 1.0,
+        "conversions_value": 120.0,
+        "ctr": 0.01,
+        "average_cpc": 1.5,
+        "cvr": 0.0192,
+        "cpa": 78.0
+      },
+      {
+        "campaign_id": "1001",
+        "campaign_name": "Search - Core",
+        "ad_group_id": "2001",
+        "ad_group_name": "Main",
+        "criterion_id": "3002",
+        "status": "ENABLED",
+        "keyword_text": "music ai tool",
+        "match_type": "PHRASE",
+        "impressions": 4100,
+        "clicks": 70,
+        "cost_micros": 92000000,
+        "cost": 92.0,
+        "conversions": 1.0,
+        "conversions_value": 120.0,
+        "ctr": 0.0171,
+        "average_cpc": 1.31,
+        "cvr": 0.0143,
+        "cpa": 92.0
+      },
+      {
+        "campaign_id": "1001",
+        "campaign_name": "Search - Core",
+        "ad_group_id": "2001",
+        "ad_group_name": "Main",
+        "criterion_id": "3003",
+        "status": "ENABLED",
+        "keyword_text": "song maker app",
+        "match_type": "EXACT",
+        "impressions": 2700,
+        "clicks": 58,
+        "cost_micros": 70000000,
+        "cost": 70.0,
+        "conversions": 1.0,
+        "conversions_value": 120.0,
+        "ctr": 0.0215,
+        "average_cpc": 1.21,
+        "cvr": 0.0172,
+        "cpa": 70.0
+      }
+    ],
+    "search_terms": [
+      {
+        "campaign_id": "1001",
+        "campaign_name": "Search - Core",
+        "ad_group_id": "2001",
+        "ad_group_name": "Main",
+        "search_term": "best ai music generator",
+        "status": "ADDED",
+        "impressions": 1100,
+        "clicks": 21,
+        "cost_micros": 30000000,
+        "cost": 30.0,
+        "conversions": 1.0,
+        "conversions_value": 120.0,
+        "ctr": 0.0191,
+        "average_cpc": 1.43,
+        "cvr": 0.0476,
+        "cpa": 30.0
+      },
+      {
+        "campaign_id": "1001",
+        "campaign_name": "Search - Core",
+        "ad_group_id": "2001",
+        "ad_group_name": "Main",
+        "search_term": "free music bot",
+        "status": "NONE",
+        "impressions": 1700,
+        "clicks": 15,
+        "cost_micros": 23000000,
+        "cost": 23.0,
+        "conversions": 0.0,
+        "conversions_value": 0.0,
+        "ctr": 0.0088,
+        "average_cpc": 1.53,
+        "cvr": 0.0,
+        "cpa": null
+      }
+    ],
+    "top_campaigns": [],
+    "top_keywords": [],
+    "top_search_terms": []
+  },
+  "compare": {
+    "account": {
+      "impressions": 10000,
+      "clicks": 220,
+      "cost_micros": 260000000,
+      "cost": 260.0,
+      "conversions": 5.0,
+      "conversions_value": 600.0,
+      "ctr": 0.022,
+      "average_cpc": 1.18,
+      "cvr": 0.0227,
+      "cpa": 52.0
+    },
+    "campaigns": [],
+    "ad_groups": [],
+    "keywords": [],
+    "search_terms": [],
+    "top_campaigns": [],
+    "top_keywords": [],
+    "top_search_terms": []
+  }
+}
